@@ -38,7 +38,7 @@
         <guava.version>33.7.2-jre</guava.version>
         <!-- Spring Boot 4 serves JSON with Jackson 3; Jackson 2 stays for third-party libraries (swagger-core, Azure SDK).
              jackson-databind CVE-2026-59889, CVE-2026-54515 and GHSA-1035 require >= 2.21.5 -->
-        <jackson2.version>2.21.8</jackson2.version>
+        <jackson2.version>2.21.9</jackson2.version>
         <jackson3.version>3.1.8</jackson3.version>
         <!-- spring-security-oauth2-client 6.5.11 pulls nimbus-jose-jwt 9.37.3 via oauth2-oidc-sdk; CVE-2025-53864 requires >= 9.37.4 -->
         <nimbus-jose-jwt.version>9.37.4</nimbus-jose-jwt.version>
