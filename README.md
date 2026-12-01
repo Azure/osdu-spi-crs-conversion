@@ -9,6 +9,9 @@
 
 CRS Conversion converts points, GeoJSON features, wellbore trajectories, and seismic bin grids from one coordinate reference system to another.
 
+> [!NOTE]
+> Version 2.0.0 aligns version numbers across the OSDU SPI service repositories. The major bump does not by itself mark a breaking change.
+
 ## At a glance
 
 | | |
