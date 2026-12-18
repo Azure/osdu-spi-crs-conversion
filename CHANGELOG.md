@@ -1,5 +1,15 @@
 # Changelog
 
+## [2.0.1](https://github.com/Azure/osdu-spi-crs-conversion/compare/v2.0.0...v2.0.1) (2026-12-18)
+
+
+### 🔧 Miscellaneous
+
+* Sync template updates ([05cbdc7](https://github.com/Azure/osdu-spi-crs-conversion/commit/05cbdc7e022d9a2ebec63983e8c435600f933306))
+* Sync template updates ([1befe64](https://github.com/Azure/osdu-spi-crs-conversion/commit/1befe6463b0b89f4bbd5762274a496ae2834f14b))
+* **template-sync:** Sync template updates (updated 2026-12-14) ([2f4c167](https://github.com/Azure/osdu-spi-crs-conversion/commit/2f4c167bda98b70022c0da36fb812ba8583dd571))
+* **template-sync:** Sync template updates (updated 2026-12-18) ([74def0b](https://github.com/Azure/osdu-spi-crs-conversion/commit/74def0b095a76aeb6113fc5dfc221b5b399653eb))
+
 ## [2.0.0](https://github.com/Azure/osdu-spi-crs-conversion/compare/v1.4.0...v2.0.0) (2026-12-01)
 
 
