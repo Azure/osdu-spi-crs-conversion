@@ -96,7 +96,7 @@ public class ConvertTrajectoryRequestV4 {
     @JsonProperty("inputKind")
     @JsonSetter(nulls = Nulls.FAIL)
     @JsonDeserialize(using = StrictStringDeserializer.class)
-    @Schema(allowableValues = {"MD_Incl_Azim", "MD_Inclination_Azimuth", "Md_Incl_Azim", "dX_dY_dZ", "MD_Incl"},
+    @Schema(allowableValues = {"MD_Incl_Azim", "MD_Inclination_Azimuth", "dX_dY_dZ", "MD_Incl"},
             description = Constants.SWAGGER_TRJ_REQ_INPUT_KIND, type = "string", example = Constants.SWAGGER_TRJ_REQ_INPUT_KIND_EXAMPLE)
     public String inputKind;
 
