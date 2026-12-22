@@ -1,5 +1,26 @@
 # Changelog
 
+## [2.0.1](https://github.com/Azure/osdu-spi-crs-conversion/compare/v2.0.0...v2.0.1) (2026-12-22)
+
+
+### 🐛 Bug Fixes
+
+* Drop the Md_Incl_Azim case alias from the v4 inputKind enum ([b288f30](https://github.com/Azure/osdu-spi-crs-conversion/commit/b288f308630a6ae3de25cf0d4aa6e1e332671eee))
+* Sync upstream changes from b288f308 ([5b00ee1](https://github.com/Azure/osdu-spi-crs-conversion/commit/5b00ee1d17e510c81df0e1fc91e8414ef98b4f9d))
+
+
+### 🔧 Miscellaneous
+
+* Generate filtered upstream tree ([203cee6](https://github.com/Azure/osdu-spi-crs-conversion/commit/203cee6855443b9e2665de346f89349ae76a21a3))
+* **notice:** Refresh NOTICE from Component Governance ([88da9eb](https://github.com/Azure/osdu-spi-crs-conversion/commit/88da9ebcd86d569b5409210008a65da6771b1bb6))
+* **notice:** Refresh NOTICE from Component Governance ([34d645f](https://github.com/Azure/osdu-spi-crs-conversion/commit/34d645f18bfb9883b0ddddf9876e844639e7d8d1))
+* Sync template updates ([9a1d29d](https://github.com/Azure/osdu-spi-crs-conversion/commit/9a1d29dab8a03432a21a31225b48357d2c63b74a))
+* Sync template updates ([05cbdc7](https://github.com/Azure/osdu-spi-crs-conversion/commit/05cbdc7e022d9a2ebec63983e8c435600f933306))
+* Sync template updates ([1befe64](https://github.com/Azure/osdu-spi-crs-conversion/commit/1befe6463b0b89f4bbd5762274a496ae2834f14b))
+* **template-sync:** Sync template updates (updated 2026-12-14) ([2f4c167](https://github.com/Azure/osdu-spi-crs-conversion/commit/2f4c167bda98b70022c0da36fb812ba8583dd571))
+* **template-sync:** Sync template updates (updated 2026-12-18) ([74def0b](https://github.com/Azure/osdu-spi-crs-conversion/commit/74def0b095a76aeb6113fc5dfc221b5b399653eb))
+* **template-sync:** Sync template updates (updated 2026-12-19) ([eec0f26](https://github.com/Azure/osdu-spi-crs-conversion/commit/eec0f26514e30420bbc437ac89d1d42d81c215dc))
+
 ## [2.0.0](https://github.com/Azure/osdu-spi-crs-conversion/compare/v1.4.0...v2.0.0) (2026-12-01)
 
 
